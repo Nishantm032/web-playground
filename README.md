@@ -1,8 +1,9 @@
 # Web Playground
 
-This project is created to practice VS Code fundamentals and essential extensions.
+This repository is part of **Session 1 & 2**. It contains the VS Code setup, Prettier configuration, and basic Git configuration practice.
 
-## VS Code Fundamentals
+
+## 🧩 Session 1: VS Code Fundamentals + Extensions
 
 - Explored VS Code UI
 - Used Command Palette
@@ -10,11 +11,28 @@ This project is created to practice VS Code fundamentals and essential extension
 
 ## Installed Extensions
 
-- Prettier – Code formatter
-- Live Server – Local development server
-- ESLint – JavaScript linter
+- **Prettier** – Code formatter: Automatically formats code on save to maintain consistency
+- **Live Server** – Local development server: Launches a local development server with live reload
+- **ESLint** – JavaScript linter: Highlights and fixes JavaScript syntax/style errors
+
 
 ## Editor Configuration
 
 - Default formatter: Prettier
 - Format on save: enabled
+
+---
+
+## 📝 Session 2: Git Basics – Local Workflow
+
+### Git Setup
+
+- Initialized Git repository using `git init`
+- Set default branch to `main`
+- Configured Git user details
+
+```bash
+git config --global user.name "Nishantm032"
+git config --global user.email "mishranishant555@gmail.com"
+
+```
