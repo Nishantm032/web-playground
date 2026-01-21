@@ -1,6 +1,6 @@
 # Web Playground
 
-This repository is part of **Session 1 & 2**. It contains the VS Code setup, Prettier configuration, and basic Git configuration practice.
+This repository is part of **Session 1 , 2 & 3**. It contains the VS Code setup, Prettier configuration, and basic Git configuration practice.
 
 ## 🧩 Session 1: VS Code Fundamentals + Extensions
 

@@ -1,0 +1,34 @@
+p {
+  font-family: Arial, sans-serif;
+  color: blue;
+}
+
+.common {
+  background-color: #f0f0f0;
+  padding: 10px;
+  border: 2px solid #333;
+  margin: 10px 0;
+}
+
+#unique {
+  color: red;
+  font-weight: bold;
+}
+
+.box-demo .box {
+  width: 400px;
+  height: 260px;
+  padding: 35px;
+  border: 5px solid green;
+  margin: 60px;
+  background-color: yellow;
+}
+
+.selectors-demo {
+  font-size: 18px;
+  color: purple;
+}
+
+p.common {
+  color: orange;
+}
