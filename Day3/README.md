@@ -1,17 +1,18 @@
-🚀 Frontend Development Practice
-Sessions 1, 2, 3 & 4
+# 🚀 Frontend Development Practice
+
+## Sessions 1, 2, 3 & 4
 
 This project documents four frontend learning sessions focused on VS Code productivity, web accessibility, CSS fundamentals, and responsive Flexbox layouts.
 
-📘 Session 1: VS Code Power Usage
+# 📘 Session 1: VS Code Power Usage
 
 Emmet, Snippets & JavaScript Debugging
 
-🎯 Focus
+## 🎯 Focus
 
 Improving development speed and debugging skills using Visual Studio Code.
 
-✔ Tasks Completed
+## ✔ Tasks Completed
 
 Practiced Emmet abbreviations
 
@@ -19,7 +20,7 @@ Created a custom HTML boilerplate snippet
 
 Configured JavaScript debugging in VS Code
 
-📂 Deliverables
+### 📂 Deliverables
 
 .vscode/launch.json
 
@@ -29,7 +30,7 @@ snippets.md (HTML snippet)
 
 app.js (debug demo)
 
-📚 Resources
+### 📚 Resources
 
 Emmet Cheat Sheet
 
@@ -37,12 +38,13 @@ VS Code Snippets
 
 VS Code Debugging
 
-📗 Session 2: HTML Forms & Accessibility Essentials
-🎯 Focus
+# 📗 Session 2: HTML Forms & Accessibility Essentials
+
+### 🎯 Focus
 
 Building accessible and semantic HTML forms.
 
-✔ Tasks Completed
+## ✔ Tasks Completed
 
 Built an accessible signup form
 
@@ -54,7 +56,7 @@ Ensured keyboard navigation
 
 Tested with Lighthouse
 
-📂 Deliverables
+### 📂 Deliverables
 
 signup.html
 
@@ -62,23 +64,23 @@ lighthouse-accessibility.html
 
 Lighthouse report screenshot
 
-📚 Resources
+### 📚 Resources
 
 MDN HTML Forms Guide
 
 MDN Accessibility Intro
 
-Using ARIA
+### Using ARIA
 
-📙 Session 3: CSS Fundamentals
+# 📙 Session 3: CSS Fundamentals
 
-Box Model, Selectors & Specificity
+### Box Model, Selectors & Specificity
 
-🎯 Focus
+### 🎯 Focus
 
 Understanding how CSS controls layout and styling.
 
-✔ Tasks Completed
+### ✔ Tasks Completed
 
 Demonstrated CSS box model
 
@@ -88,23 +90,45 @@ Applied specificity rules
 
 Added before/after visual comparison
 
-📂 Deliverables
+## 📸 DevTools Box Model
+
+### 🔴 Before (Initial Box Model Values)
+
+Basic width and height defined
+
+Initial padding and margin applied
+
+Box model visible but compact
+
+![Before Box Model](./session-3/screenshot/before-screenshot.png)
+
+### 🟢 After (Modified Box Model Values)
+
+Increased width and height
+
+Expanded padding and margin
+
+Spacing and structure more visible
+
+![After Box Model](./session-3/screenshot/after-screenshot.png)
+
+### 📂 Deliverables
 
 index.html
 
 style.css
 
-Before & after screenshots
+Before and After screenshot
 
-📕 Session 4: Flexbox Layout Lab
+# 📕 Session 4: Flexbox Layout Lab
 
-Responsive Layout & Navigation
+## Responsive Layout & Navigation
 
-🎯 Focus
+## 🎯 Focus
 
 Building responsive layouts using Flexbox and adapting designs for different screen sizes.
 
-✔ Tasks Completed
+## ✔ Tasks Completed
 
 Created responsive header with navigation
 
@@ -118,7 +142,21 @@ Integrated Flexbox with previous HTML structure
 
 Tested responsive behavior on multiple screen sizes
 
-📂 Deliverables
+# 📸 Responsive Views
+
+## 🖥️ Desktop View
+
+![Desktop View](./session-4/screenshot/destop-view.png)
+
+## 📱 Mobile View
+
+![Mobile View](./session-4/screenshot/responsive-mobilescreen-view.png)
+
+## 📲 Tablet View
+
+![Tablet View](./session-4/screenshot/responsive-tabletscreen-view.png)
+
+### 📂 Deliverables
 
 responsive.css – Flexbox and responsive styles
 
@@ -126,13 +164,13 @@ Updated index.html – Semantic layout with Flexbox
 
 Short screen capture of responsive behavior
 
-📚 Resources
+### 📚 Resources
 
 MDN Flexbox
 
 Flexbox Froggy Game
 
-🏁 Learning Outcomes
+### 🏁 Learning Outcomes
 
 After completing these sessions, I can:
 
@@ -150,6 +188,6 @@ Control layouts using Flexbox
 
 Build responsive navigation and card grids
 
-📌 Conclusion
+### 📌 Conclusion
 
 These sessions strengthened my frontend foundation by combining productivity tools, accessibility, CSS fundamentals, and responsive design into practical hands-on exercises.
