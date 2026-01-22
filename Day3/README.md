@@ -20,7 +20,7 @@ Created a custom HTML boilerplate snippet
 
 Configured JavaScript debugging in VS Code
 
-### 📂 Deliverables
+## 📂 Deliverables
 
 .vscode/launch.json
 
@@ -30,7 +30,7 @@ snippets.md (HTML snippet)
 
 app.js (debug demo)
 
-### 📚 Resources
+## 📚 Resources
 
 Emmet Cheat Sheet
 
@@ -78,15 +78,15 @@ MDN Accessibility Intro
 
 ### 🎯 Focus
 
-Understanding how CSS controls layout and styling.
+Understanding how **CSS controls layout and styling.**
 
 ### ✔ Tasks Completed
 
-Demonstrated CSS box model
+Demonstrated **CSS box model**
 
 Practiced selectors and inheritance
 
-Applied specificity rules
+Applied **specificity rules**
 
 Added before/after visual comparison
 
@@ -118,7 +118,7 @@ index.html
 
 style.css
 
-Before and After screenshot
+**Before and After screenshot
 
 # 📕 Session 4: Flexbox Layout Lab
 
